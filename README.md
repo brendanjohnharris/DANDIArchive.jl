@@ -3,6 +3,8 @@
 [![Build Status](https://github.com/brendanjohnharris/DANDIArchive.jl/actions/workflows/CI.yml/badge.svg?branch=main)](https://github.com/brendanjohnharris/DANDIArchive.jl/actions/workflows/CI.yml?query=branch%3Amain)
 [![Coverage](https://codecov.io/gh/brendanjohnharris/DANDIArchive.jl/branch/main/graph/badge.svg)](https://codecov.io/gh/brendanjohnharris/DANDIArchive.jl)
 
+**This package no longer works.** It installs an old DANDI client that the DANDI server now rejects, and it is not maintained. To stream NWB files, see [NWBStream.jl](https://github.com/brendanjohnharris/NWBStream.jl).
+
 This little package wraps functions from the [Dandi](https://dandiarchive.org/) [python](https://github.com/dandi/dandi-cli) API.
 
 Functions and classes from the python API can be accessed with:
